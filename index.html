@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>So Good - Premium Crispy & Tasty Fast Food</title>
+  <meta name="description"
+    content="Savor the premium taste of So Good. From juicy cheeseburgers and crispy chicken broast to golden shrimp and oriental sausages. Crafted with quality ingredients.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       CREATIVE PRELOADER
+       ========================================================================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-hat-wrapper">
+        <img class="preloader-logo" src="assets/logo.png" alt="So Good logo">
+      </div>
+      <div class="preloader-status-text" id="preloader-status-text">Baking goodness...</div>
+      <div class="preloader-progress-track">
+        <div class="preloader-progress-bar" id="preloader-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SVG INLINE DEFINITIONS (For reusable icons & doodles)
+       ========================================================================== -->
+  <svg style="display: none;">
+    <!-- Chef Hat Logo -->
+    <g id="logo-chef-hat">
+      <path
+        d="M24 4c-5.5 0-9.9 3.5-10.8 8.1C8.6 13 5 17.1 5 22c0 5.5 4.5 10 10 10h18c5.5 0 10-4.5 10-10 0-4.9-3.6-9-8.2-9.9C33.9 7.5 29.5 4 24 4z"
+        fill="var(--cream)" stroke="var(--brown)" stroke-width="3" stroke-linejoin="round" />
+      <path d="M12 28h24v6H12z" fill="var(--orange)" stroke="var(--brown)" stroke-width="3" stroke-linejoin="round" />
+      <path d="M16 34v3c0 2.2 1.8 4 4 4h8c2.2 0 4-1.8 4-4v-3" fill="var(--brown)" stroke="var(--brown)" stroke-width="3"
+        stroke-linejoin="round" />
+      <!-- Happy face details -->
+      <circle cx="20" cy="22" r="2" fill="var(--brown)" />
+      <circle cx="28" cy="22" r="2" fill="var(--brown)" />
+      <path d="M22 25.5c1 1 2 1.5 2 1.5s1-.5 2-1.5" stroke="var(--brown)" stroke-width="2" stroke-linecap="round"
+        fill="none" />
+    </g>
+
+    <!-- Sparkle/Star Icon -->
+    <g id="icon-sparkle">
+      <path d="M12 2s.5 6.5 3 9 9 3 9 3-6.5.5-9 3-3 9-3 9-.5-6.5-3-9-9-3-9-3 6.5-.5 9-3 3-9 3-9z" fill="currentColor" />
+    </g>
+
+    <!-- Social Icons -->
+    <g id="icon-instagram">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="18" cy="6" r="1.5" fill="currentColor" />
+    </g>
+    <g id="icon-facebook">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linejoin="round" />
+    </g>
+    <g id="icon-twitter">
+      <path
+        d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
+        fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+    </g>
+  </svg>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="assets/logo.png" alt="So Good logo">
+
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#recipes" class="nav-link">Recipes</a>
+        <a href="#gallery" class="nav-link">Our Products</a>
+        <a href="#signature" class="nav-link">Signature</a>
+        <a href="#location" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <!-- Header Cart Trigger -->
+        <div class="header-cart-btn" id="header-cart-btn" aria-label="Open Shopping Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+          <div class="cart-count-bubble" id="header-cart-count">0</div>
+        </div>
+        <a href="#signature" class="btn btn-orange">Order Now</a>
+        <div class="menu-toggle" id="mobile-menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== */ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left Column: Title & Text -->
+        <div class="hero-content">
+          <div class="hero-title-container">
+            <h1 class="hero-title">
+              <span class="title-row">A FRESH</span>
+              <span class="title-row">TASTE <span class="script-accent">of</span> THE</span>
+              <span class="title-row">WORLD!</span>
+            </h1>
+          </div>
+          <p class="hero-subtitle">
+            Welcome to the ultimate world of flavor! Dive into our premium range of crispy shrimp, juicy burgers, golden
+            chicken breast, and sizzling sausages.
+          </p>
+          <div class="hero-cta">
+            <a href="#signature" class="btn btn-yellow">Order Online</a>
+            <a href="#gallery" class="btn btn-outline" style="color: var(--white); border-color: var(--white);">Explore
+              Food</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Visual Composition -->
+        <div class="hero-visual">
+          <!-- Rotating Stamp Badge -->
+          <div class="hero-stamp-wrapper">
+            <svg viewBox="0 0 120 120" width="100%" height="100%">
+              <path id="stampPath" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0" fill="none" />
+              <circle cx="60" cy="60" r="48" fill="none" stroke="var(--yellow)" stroke-width="2"
+                stroke-dasharray="4 4" />
+              <text font-family="var(--font-display)" font-size="10" fill="var(--yellow)" letter-spacing="1.5">
+                <textPath href="#stampPath" startOffset="0%">
+                  ★ SO TASTY ★ SO CRISPY ★ SO FRESH ★ SO GOOD
+                </textPath>
+              </text>
+            </svg>
+          </div>
+
+          <!-- Main Image Showcase -->
+          <div class="hero-main-img-wrapper">
+            <img src="assets\WhatsApp Image 2026-05-20 at 10.06.08 PM.jpeg" alt="So Good Packagings Showcase" class="hero-main-img">
+          </div>
+
+          <!-- Floating Doodles -->
+          <!-- Chef Hat Doodle (image) -->
+          <img class="hero-doodle doodle-chef-hat" src="assets/logo.png" alt="So Good logo">
+
+          <!-- Burger Doodle -->
+          <svg class="hero-doodle doodle-burger" viewBox="0 0 32 32"
+            style="fill: none; stroke: var(--yellow); stroke-width: 2.5; stroke-linecap: round;">
+            <path d="M6 18h20m-20 4h20m-20-8c0-5 3-7 10-7s10 2 10 7H6zM8 22c0 3 3 5 8 5s8-2 8-5H8z" />
+            <circle cx="12" cy="11" r="1.2" fill="var(--yellow)" />
+            <circle cx="16" cy="10" r="1.2" fill="var(--yellow)" />
+            <circle cx="20" cy="11" r="1.2" fill="var(--yellow)" />
+          </svg>
+
+          <!-- Shrimp Doodle -->
+          <svg class="hero-doodle doodle-shrimp" viewBox="0 0 32 32"
+            style="fill: none; stroke: var(--white); stroke-width: 2.5; stroke-linecap: round;">
+            <path d="M26 12c-4-4-10-3-14 1s-5 8-5 12c0 2 2 3 3 1.5s2.5-4 5.5-5.5s7-1 9.5-3.5 2-4.5 1-5.5z" />
+            <path d="M12 14c-1.5-1.5-3.5-1-4.5.5s.5 3 2 3M24 10c0-3-1-5-3-6m1 7c1.5-1.5 3-1.5 4-3.5" />
+          </svg>
+
+          <!-- Sausage Doodle -->
+          <svg class="hero-doodle doodle-sausage" viewBox="0 0 32 32"
+            style="fill: none; stroke: var(--yellow); stroke-width: 2.5; stroke-linecap: round;">
+            <rect x="6" y="12" width="20" height="8" rx="4" transform="rotate(-15 16 16)" />
+            <path d="M5 16c-2 0-3-2-2-4s3-1 3 1M27 16c2 0 3 2 2 4s-3 1-3-1" />
+          </svg>
+
+          <!-- Handdrawn Arrow Doodle -->
+          <svg class="hero-doodle doodle-arrow" viewBox="0 0 100 100"
+            style="fill: none; stroke: var(--yellow); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round;">
+            <path d="M20 50c30-20 60-10 60 10C80 80 50 80 40 60c-5-10 0-25 15-20" />
+            <path d="M45 35l12 5-3 12" />
+          </svg>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SCROLLING MARQUEE BANNER
+       ========================================================================== -->
+  <section class="marquee-banner">
+    <div class="marquee-content">
+      <!-- Repeat twice for seamless loop -->
+      <div class="marquee-item">
+        SO TASTY • <span>SO CRISPY</span> • BE HAPPY • SO GOOD •
+        <img class="marquee-icon" src="assets/logo.png" alt="So Good logo">
+        DOUBLE CHEESEBURGER • <span>CHICKEN BROAST</span> •
+        <img class="marquee-icon" src="assets/logo.png" alt="So Good logo">
+        CRISPY SHRIMP • <span>ORIENTAL SAUSAGE</span> •
+      </div>
+      <div class="marquee-item">
+        SO TASTY • <span>SO CRISPY</span> • BE HAPPY • SO GOOD •
+        <img class="marquee-icon" src="assets/logo.png" alt="So Good logo">
+        DOUBLE CHEESEBURGER • <span>CHICKEN BROAST</span> •
+        <img class="marquee-icon" src="assets/logo.png" alt="So Good logo">
+        CRISPY SHRIMP • <span>ORIENTAL SAUSAGE</span> •
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT SECTION
+       ========================================================================== -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Left: Text content -->
+        <div class="about-content">
+          <h2 class="about-heading">
+            <span class="title-row">TASTE the</span>
+            <span class="title-row">GOODNESS <span class="script-accent">of</span> SO GOOD</span>
+          </h2>
+          <div class="about-text">
+            <p>
+              At So Good, we believe that premium quality and mouthwatering flavor go hand in hand. Every product we
+              make is crafted from carefully selected ingredients, seasoned with custom spice blends, and frozen at peak
+              freshness to bring restaurant-quality food straight to your table.
+            </p>
+            <p>
+              Whether you are preparing a quick crispy shrimp dinner, hosting a burger slider party, or frying up golden
+              chicken strips, we are proud to share our family's favorite snacks with you.
+            </p>
+          </div>
+          <a href="#signature" class="btn btn-brown">Learn More</a>
+        </div>
+
+        <!-- Right: Rounded organic image frame with overlay badges -->
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <img src="assets\WhatsApp Image 2026-05-20 at 10.07.01 PM.jpeg" alt="Happy family dining with Crispy Shrimp"
+              class="about-img">
+          </div>
+
+          <!-- Illustrated overlays -->
+          <svg class="about-arrow-doodle" viewBox="0 0 100 100"
+            style="fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;">
+            <path d="M15 20c20 20 40 10 50 35C75 75 55 85 30 75" />
+            <path d="M25 65l5 10 10-5" />
+          </svg>
+
+          <img class="about-chef-doodle" src="assets/logo.png" alt="So Good logo">
+
+          <!-- Stamp Badges -->
+          <!-- Quality Stamp -->
+          <div class="about-stamp-quality">
+            <svg viewBox="0 0 120 120" width="100%" height="100%">
+              <circle cx="60" cy="60" r="50" fill="var(--orange)" stroke="var(--brown)" stroke-width="3" />
+              <circle cx="60" cy="60" r="44" fill="none" stroke="var(--white)" stroke-dasharray="3 3" />
+              <path id="qualityPath" d="M 60,60 m -34,0 a 34,34 0 1,1 68,0 a 34,34 0 1,1 -68,0" fill="none" />
+              <text font-family="var(--font-display)" font-size="9.5" fill="var(--white)" letter-spacing="1">
+                <textPath href="#qualityPath" startOffset="0%">
+                  ★ 100% PREMIUM QUALITY ★ SO GOOD
+                </textPath>
+              </text>
+              <svg x="42" y="42" width="36" height="36">
+                <image href="assets/logo.png" width="36" height="36" preserveAspectRatio="xMidYMid meet"></image>
+              </svg>
+            </svg>
+          </div>
+
+          <!-- Explore With Us Badge -->
+          <div class="about-badge-explore">
+            <svg viewBox="0 0 100 100" width="100%" height="100%">
+              <rect x="5" y="25" width="90" height="50" rx="25" fill="var(--cream-dark)" stroke="var(--orange)"
+                stroke-width="3" transform="rotate(-12 50 50)" />
+              <text x="50" y="54" font-family="var(--font-display)" font-size="10.5" fill="var(--brown)"
+                text-anchor="middle" transform="rotate(-12 50 50)">
+                EXPLORE WITH US
+              </text>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       WELCOME / MENU PREVIEW SECTION
+       ========================================================================== -->
+  <section class="welcome" id="welcome">
+    <!-- Top Pattern Border -->
+    <div class="pattern-strip welcome-border-top"></div>
+
+    <div class="welcome-inner">
+      <!-- Left side: Food Photography Column -->
+      <div class="welcome-photo-side">
+        <!-- Overlaying sliced chicken and grilled sausages in premium cards -->
+        <div class="welcome-photo-card card-1">
+          <img src="assets/تحت البانر 01.png" alt="Delicious sliced grilled chicken breast with lemon">
+        </div>
+        <div class="welcome-photo-card card-2">
+          <img src="assets/تحت البانر 02.png" alt="Juicy grilled oriental sausages">
+        </div>
+      </div>
+
+      <!-- Right side: Text details -->
+      <div class="welcome-text-side">
+        <h2 class="welcome-heading">
+          <span class="title-row">FAST, SMART, EASY</span>
+          <span class="title-row">AND <span class="script-accent">so</span> GOOD FOOD!</span>
+        </h2>
+        <p class="welcome-subtitle">Get ready to cook sweet, easy, and super tasty meals.</p>
+        <p class="welcome-desc">
+          Cooking restaurant-grade food at home has never been easier. With So Good, we've prepared everything for you.
+          Pop our chicken breast strips, sausages, or sliders in the pan, air fryer, or grill, and in minutes, you'll be
+          serving plates that will make everyone smile.
+        </p>
+
+        <div class="welcome-cta">
+          <a href="#gallery" class="btn btn-brown">View Our Products</a>
+          <a href="#signature" class="btn btn-orange">Order Now</a>
+        </div>
+
+        <!-- Floating chef hat in background -->
+        <img class="welcome-chef-hat-overlay" src="assets/logo.png" style="opacity: 0.12;" alt="So Good logo">
+      </div>
+    </div>
+
+    <!-- Bottom Pattern Border -->
+    <div class="pattern-strip welcome-border-bottom"></div>
+  </section>
+
+  <!-- ==========================================================================
+       GALLERY SECTION
+       ========================================================================== -->
+  <section class="gallery section-padding" id="gallery">
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="gallery-header">
+        <div class="gallery-title-wrapper">
+          <!-- Chef Hat Logo -->
+          <img class="title-logo" src="assets/logo.png" alt="So Good logo">
+          <h2 class="gallery-title">Our Products</h2>
+          <!-- Handdrawn arrow pointing from the header to grid -->
+          <svg class="title-arrow" viewBox="0 0 100 100"
+            style="fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;">
+            <path d="M10 30c30-15 50 5 60 25C75 75 50 85 40 70c-5-7-2-15 5-18" />
+            <path d="M35 70l5 5 10-5" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs-container">
+        <div class="category-tabs">
+          <button class="tab-btn active" data-filter="all">All Items</button>
+          <button class="tab-btn" data-filter="burgers">Burgers</button>
+          <button class="tab-btn" data-filter="chicken">Broast & Strips</button>
+          <button class="tab-btn" data-filter="seafood">Seafood</button>
+          <button class="tab-btn" data-filter="sausages">Sausages & Shawerma</button>
+        </div>
+      </div>
+
+      <!-- Masonry Layout Grid (showing 8 packaging boxes/bags) -->
+      <div class="gallery-grid">
+
+        <!-- Card 1: Double Cheeseburger -->
+        <div class="gallery-card col-2 row-2" data-category="burgers" data-id="double-cheeseburger">
+          <img src="assets/web 12.png" alt="Double Cheeseburger Box Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Double Cheeseburger</h3>
+            <span class="gallery-card-desc">100% Pure Beef & Melted Cheese</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Crispy Shrimp -->
+        <div class="gallery-card row-2" data-category="seafood" data-id="crispy-shrimp">
+          <img src="assets/web 6.png" alt="Crispy Shrimp Bag Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Crispy Shrimp</h3>
+            <span class="gallery-card-desc">Golden, crunchy, and savory</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Chicken Broast -->
+        <div class="gallery-card" data-category="chicken" data-id="chicken-broast">
+          <img src="assets/web 8.png" alt="Chicken Broast Box Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Chicken Broast</h3>
+            <span class="gallery-card-desc">Tender chicken seasoned with spices</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Mini Cheeseburger Sliders -->
+        <div class="gallery-card" data-category="burgers" data-id="cheeseburger-sliders">
+          <img src="assets/web 11.png" alt="Mini Cheeseburger Sliders Box Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Cheeseburger Sliders</h3>
+            <span class="gallery-card-desc">Perfect bite-sized party sliders</span>
+          </div>
+        </div>
+
+        <!-- Card 5: Fish Fillet -->
+        <div class="gallery-card" data-category="seafood" data-id="fish-fillet">
+          <img src="assets/web 9.png" alt="Fish Fillet Bag Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Fish Fillet</h3>
+            <span class="gallery-card-desc">Crunchy breaded white fish fillets</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Chicken Shawerma -->
+        <div class="gallery-card col-2" data-category="sausages" data-id="chicken-shawerma">
+          <img src="assets/web 7.png" alt="Chicken Shawerma Bag Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Chicken Shawerma</h3>
+            <span class="gallery-card-desc">Juicy chicken with traditional spices</span>
+          </div>
+        </div>
+
+        <!-- Card 7: Oriental Sausage -->
+        <div class="gallery-card" data-category="sausages" data-id="oriental-sausage">
+          <img src="assets/web 10.png" alt="Oriental Sausage Bag Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Oriental Sausage</h3>
+            <span class="gallery-card-desc">Spicy and aromatic beef sausages</span>
+          </div>
+        </div>
+
+        <!-- Card 8: Chicken Strips -->
+        <div class="gallery-card" data-category="chicken" data-id="chicken-strips">
+          <img src="assets/web 13.png" alt="Chicken Strips Bag Packaging">
+          <div class="gallery-card-info">
+            <h3 class="gallery-card-title">Chicken Strips</h3>
+            <span class="gallery-card-desc">Crispy and tender breast meat strips</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Centered View Gallery CTA -->
+      <div class="gallery-footer">
+        <a href="#signature" class="btn btn-orange">Shop All Products</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SIGNATURE FOODS SECTION
+       ========================================================================== -->
+  <section class="signature section-padding" id="signature">
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="signature-header">
+        <div class="signature-title-wrapper">
+          <h2 class="signature-title">
+            SIGNATURE
+            <span class="script-accent">foods</span>
+          </h2>
+          <!-- Illustrated coffee and bread icons around heading -->
+          <svg class="signature-doodle-cup" viewBox="0 0 32 32"
+            style="fill: none; stroke: var(--orange); stroke-width: 2.5; stroke-linecap: round;">
+            <path d="M6 12h16v10a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6V12z" />
+            <path d="M22 15h4a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-4" />
+            <path d="M9 7c1-1 1-3 1-3M14 7c0-2 1-3 1-3M19 7c-1-1 0-3 0-3" />
+          </svg>
+          <svg class="signature-doodle-shrimp" viewBox="0 0 32 32"
+            style="fill: none; stroke: var(--brown); stroke-width: 2.5;">
+            <path d="M26 12c-4-4-10-3-14 1s-5 8-5 12c0 2 2 3 3 1.5s2.5-4 5.5-5.5s7-1 9.5-3.5 2-4.5 1-5.5z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Rotating stamp category cards -->
+      <div class="signature-grid">
+
+        <!-- Stamp Card 1: Burgers -->
+        <div class="stamp-card" data-id="double-cheeseburger">
+          <div class="stamp-card-img-wrapper">
+            <img src="assets/web 12.png" alt="Double Cheeseburger box">
+          </div>
+          <h3 class="stamp-card-title">Burgers</h3>
+          <p class="stamp-card-desc">
+            Juicy double beef patty, melted cheddar cheese, and soft buns. Ready to satisfy your biggest burger cravings
+            in minutes.
+          </p>
+          <span class="stamp-card-hashtags">#JUICY #BURGERLOVE</span>
+        </div>
+
+        <!-- Stamp Card 2: Chicken -->
+        <div class="stamp-card" data-id="chicken-broast">
+          <div class="stamp-card-img-wrapper">
+            <img src="assets/web 8.png" alt="Chicken Broast box">
+          </div>
+          <h3 class="stamp-card-title">Broast</h3>
+          <p class="stamp-card-desc">
+            Golden, crunchy, and tender chicken broast seasoned with our chef's secret blend of herbs and spices.
+          </p>
+          <span class="stamp-card-hashtags">#CRISPY #TENDER</span>
+        </div>
+
+        <!-- Stamp Card 3: Seafood -->
+        <div class="stamp-card" data-id="crispy-shrimp">
+          <div class="stamp-card-img-wrapper">
+            <img src="assets/web 6.png" alt="Crispy Shrimp bag">
+          </div>
+          <h3 class="stamp-card-title">Seafood</h3>
+          <p class="stamp-card-desc">
+            Premium catch-of-the-day crispy shrimp and tender fish fillets breaded to golden perfection for a crunchy
+            seafood feast.
+          </p>
+          <span class="stamp-card-hashtags">#GOLDEN #SEAFOOD</span>
+        </div>
+
+        <!-- Stamp Card 4: Oriental -->
+        <div class="stamp-card" data-id="oriental-sausage">
+          <div class="stamp-card-img-wrapper">
+            <img src="assets/web 10.png" alt="Oriental Sausage bag">
+          </div>
+          <h3 class="stamp-card-title">Sausages</h3>
+          <p class="stamp-card-desc">
+            Rich oriental beef sausages and spiced chicken shawarma loaded with traditional aromatics for that authentic
+            street flavor.
+          </p>
+          <span class="stamp-card-hashtags">#SPICY #AROMATIC</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RECIPES SECTION
+       ========================================================================== -->
+  <section class="recipes section-padding" id="recipes">
+    <div class="container">
+      <div class="recipes-header">
+        <h2 class="recipes-title">Tastiest <span class="script-accent">recipes</span></h2>
+      </div>
+      <div class="recipes-grid">
+        <!-- Recipe Card 1 -->
+        <div class="recipe-card">
+          <div class="recipe-img-wrapper">
+            <img src="assets/تحت البانر 01.png" alt="Air-Fried Crispy Chicken Platter">
+            <span class="recipe-tag">Quick lunch</span>
+            <span class="recipe-time">15 Mins</span>
+          </div>
+          <div class="recipe-content">
+            <h3 class="recipe-title-text">Crispy Chicken Lemon Garlic Platter</h3>
+            <p class="recipe-desc">Fry So Good Crispy Chicken Strips to a golden crunch, slice, and lay over a bed of
+              jasmine rice, fresh herbs, and homemade garlic lemon sauce.</p>
+            <button class="recipe-btn">
+              View Recipe
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  fill="none" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Recipe Card 2 -->
+        <div class="recipe-card">
+          <div class="recipe-img-wrapper">
+            <img src="assets/Bottom banner أكلة حلوة وسهلة.png" alt="Loaded Shrimp Tacos">
+            <span class="recipe-tag">Dinner</span>
+            <span class="recipe-time">20 Mins</span>
+          </div>
+          <div class="recipe-content">
+            <h3 class="recipe-title-text">Crispy Shrimp Soft Tacos</h3>
+            <p class="recipe-desc">Warm soft corn tortillas, add shredded red cabbage, golden fried So Good Crispy
+              Shrimp, chopped cilantro, and drizzle with spicy sriracha mayo.</p>
+            <button class="recipe-btn">
+              View Recipe
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  fill="none" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Recipe Card 3 -->
+        <div class="recipe-card">
+          <div class="recipe-img-wrapper">
+            <img src="assets/تحت البانر 02.png" alt="Sausage Skillet">
+            <span class="recipe-tag">Breakfast</span>
+            <span class="recipe-time">18 Mins</span>
+          </div>
+          <div class="recipe-content">
+            <h3 class="recipe-title-text">Oriental Sausage Breakfast Skillet</h3>
+            <p class="recipe-desc">Sauté sliced So Good Oriental Sausages with bell peppers and onions in a hot
+              cast-iron skillet, crack three eggs over it, and cook covered until set.</p>
+            <button class="recipe-btn">
+              View Recipe
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  fill="none" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LOCATION CTA SECTION
+       ========================================================================== -->
+  <section class="location-cta section-padding" id="location">
+    <div class="container">
+      <div class="location-cta-inner">
+        <!-- Floating illustrated stamp & arrows -->
+        <svg class="location-doodle-arrow" viewBox="0 0 100 100"
+          style="fill: none; stroke: var(--orange); stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round;">
+          <path d="M15 80c30-10 45-45 25-65C30 5 15 20 25 35c8 10 25 5 35-10" />
+          <path d="M50 15l10-5-3 12" />
+        </svg>
+
+        <h2 class="location-title">Find Our Products</h2>
+        <p class="location-desc">
+          Ready to taste the goodness? Our products are available at premium supermarkets and grocery stores across
+          Canada. Find a retailer near you today!
+        </p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-orange">Find Us Near You</a>
+
+        <!-- Location circular stamp -->
+        <div class="location-doodle-stamp">
+          <svg viewBox="0 0 100 100" width="100%" height="100%">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--brown)" stroke-width="3" stroke-dasharray="4 2" />
+            <path id="locPath" d="M 50,50 m -30,0 a 30,30 0 1,1 60,0 a 30,30 0 1,1 -60,0" fill="none" />
+            <text font-family="var(--font-display)" font-size="8.5" fill="var(--brown)">
+              <textPath href="#locPath" startOffset="0%">
+                ★ PROUDLY CANADIAN ★ SO TASTY ★
+              </textPath>
+            </text>
+            <path
+              d="M50 32c-6.6 0-12 5.4-12 12 0 8 12 24 12 24s12-16 12-24c0-6.6-5.4-12-12-12zm0 17c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"
+              fill="var(--orange)" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="assets/logo.png" alt="So Good logo">
+           
+          </a>
+          <p class="footer-brand-desc">
+            Bringing families together with delicious, high-quality, and easy-to-cook meals. From burgers to crispy
+            shrimp, we keep it tasty!
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="24" height="24" viewBox="0 0 24 24">
+                <use href="#icon-instagram"></use>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="24" height="24" viewBox="0 0 24 24">
+                <use href="#icon-facebook"></use>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg width="24" height="24" viewBox="0 0 24 24">
+                <use href="#icon-twitter"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#welcome">Recipes</a></li>
+            <li><a href="#gallery">Our Products</a></li>
+            <li><a href="#signature">Signature Products</a></li>
+            <li><a href="#gallery">Our Products</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Signup -->
+        <div class="footer-newsletter">
+          <h4 class="footer-col-title">Try It Now</h4>
+          <p>Subscribe to get tasty recipe ideas, new product announcements, and exclusive discount coupons.</p>
+          <form class="newsletter-form" action="#"
+            onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required
+              aria-label="Email Address">
+            <button type="submit" class="newsletter-btn">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Credits -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 So Good Foods Inc. All Rights Reserved. Kite Design Studio.</p>
+        <p>Designed with Flavor</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24">
+      <path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z" />
+    </svg>
+  </button>
+
+  <!-- ==========================================================================
+       SHOPPING CART DRAWER OVERLAY
+       ========================================================================== -->
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1" />
+          <circle cx="20" cy="21" r="1" />
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+        </svg>
+        Your Cart
+      </h3>
+      <button class="cart-close-btn" id="cart-close-btn">&times;</button>
+    </div>
+
+    <div class="cart-items-list" id="cart-items-list">
+      <div class="cart-empty-message">Your cart is empty!</div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Delivery Charge</span>
+        <span id="cart-delivery">$4.99</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button class="btn btn-orange btn-checkout" id="cart-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- Floating Cart Trigger Badge -->
+  <div class="cart-trigger-badge" id="cart-trigger-badge" aria-label="Open Shopping Cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1" />
+      <circle cx="20" cy="21" r="1" />
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+    </svg>
+    <div class="cart-count-bubble" id="cart-count-bubble">0</div>
+  </div>
+
+  <!-- ==========================================================================
+       PRODUCT DETAILS MODAL OVERLAY
+       ========================================================================== -->
+  <div class="modal-backdrop" id="product-modal-backdrop">
+    <div class="modal-container" id="product-modal-container">
+      <button class="modal-close" id="product-modal-close" aria-label="Close details">
+        <svg viewBox="0 0 24 24">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal-grid">
+        <!-- Left Side: Packaging Image -->
+        <div class="modal-visual-side">
+          <img id="modal-product-img" src="" alt="Product packaging">
+        </div>
+
+        <!-- Right Side: Details & Stepper -->
+        <div class="modal-details-side">
+          <span class="modal-category" id="modal-product-category">Category</span>
+          <h3 class="modal-title" id="modal-product-title">Product Title</h3>
+          <div class="modal-price" id="modal-product-price">$0.00</div>
+          <p class="modal-desc" id="modal-product-desc">Detailed product description goes here.</p>
+
+          <!-- Cooking Tabs -->
+          <div>
+            <div class="cooking-tabs-nav">
+              <button class="cooking-tab-btn active" data-tab="air-fryer">Air Fryer</button>
+              <button class="cooking-tab-btn" data-tab="oven">Baking Oven</button>
+              <button class="cooking-tab-btn" data-tab="pan-grill">Grill / Fry</button>
+            </div>
+            <div class="cooking-tab-content active" id="tab-air-fryer">
+              Cooking details here.
+            </div>
+            <div class="cooking-tab-content" id="tab-oven">
+              Cooking details here.
+            </div>
+            <div class="cooking-tab-content" id="tab-pan-grill">
+              Cooking details here.
+            </div>
+          </div>
+
+          <!-- Nutrition Trigger -->
+          <div class="nutrition-trigger-container">
+            <div class="nutrition-btn-toggle" id="nutrition-toggle">
+              <span>Nutrition Facts Label</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </div>
+            <div class="nutrition-panel" id="nutrition-panel">
+              <div class="nutrition-header">
+                <h4>Nutrition Facts</h4>
+                <p>Serving Size: 100g</p>
+              </div>
+              <div class="nutrition-row bold">
+                <span>Amount Per Serving</span>
+                <span></span>
+              </div>
+              <div class="nutrition-row bold large-border">
+                <span>Calories</span>
+                <span id="nutr-calories">0</span>
+              </div>
+              <div class="nutrition-row bold">
+                <span>Total Fat</span>
+                <span id="nutr-fat">0g</span>
+              </div>
+              <div class="nutrition-row indent">
+                <span>Saturated Fat</span>
+                <span>1.5g</span>
+              </div>
+              <div class="nutrition-row bold">
+                <span>Sodium</span>
+                <span id="nutr-sodium">0mg</span>
+              </div>
+              <div class="nutrition-row bold">
+                <span>Total Carbohydrate</span>
+                <span id="nutr-carbs">0g</span>
+              </div>
+              <div class="nutrition-row indent">
+                <span>Dietary Fiber</span>
+                <span>1g</span>
+              </div>
+              <div class="nutrition-row indent">
+                <span>Sugars</span>
+                <span>0g</span>
+              </div>
+              <div class="nutrition-row bold large-border">
+                <span>Protein</span>
+                <span id="nutr-protein">0g</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add to Cart actions -->
+          <div class="modal-actions">
+            <div class="quantity-stepper">
+              <button class="stepper-btn" id="stepper-minus">-</button>
+              <span class="stepper-value" id="stepper-count">1</span>
+              <button class="stepper-btn" id="stepper-plus">+</button>
+            </div>
+            <button class="btn btn-orange btn-add-to-cart" id="modal-add-to-cart-btn">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

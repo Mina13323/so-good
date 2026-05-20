@@ -1,0 +1,18 @@
+{
+  "name": "so-good-restaurant-website",
+  "version": "1.0.0",
+  "description": "Modern, playful, and premium restaurant website for So Good foods.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server ./ -p 3000 -o"
+  },
+  "keywords": [
+    "restaurant",
+    "so-good",
+    "website",
+    "premium",
+    "playful"
+  ],
+  "author": "Antigravity Pair Programmer",
+  "license": "ISC"
+}
