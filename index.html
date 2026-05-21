@@ -7,7 +7,7 @@
   <title>So Good - Premium Crispy & Tasty Fast Food</title>
   <meta name="description"
     content="Savor the premium taste of So Good. From juicy cheeseburgers and crispy chicken broast to golden shrimp and oriental sausages. Crafted with quality ingredients.">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 
 <body>
@@ -84,7 +84,8 @@
         <a href="#recipes" class="nav-link">Recipes</a>
         <a href="#gallery" class="nav-link">Our Products</a>
         <a href="#signature" class="nav-link">Signature</a>
-        <a href="#location" class="nav-link">Contact</a>
+        <a href="restaurant-requests.html" class="nav-link">Restaurant's Requests</a>
+        <a href="#location" class="nav-link"></a>
       </nav>
 
       <div class="nav-right">
@@ -119,9 +120,9 @@
         <div class="hero-content">
           <div class="hero-title-container">
             <h1 class="hero-title">
-              <span class="title-row">A FRESH</span>
-              <span class="title-row">TASTE <span class="script-accent">of</span> THE</span>
-              <span class="title-row">WORLD!</span>
+              <span class="title-row">Good food</span>
+              <span class="title-row"> <span class="script-accent">for</span> good</span>
+              <span class="title-row"> people!</span>
             </h1>
           </div>
           <p class="hero-subtitle">
@@ -137,23 +138,29 @@
 
         <!-- Right Column: Visual Composition -->
         <div class="hero-visual">
-          <!-- Rotating Stamp Badge -->
+          <!-- Static Stamp Badge -->
           <div class="hero-stamp-wrapper">
             <svg viewBox="0 0 120 120" width="100%" height="100%">
-              <path id="stampPath" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0" fill="none" />
-              <circle cx="60" cy="60" r="48" fill="none" stroke="var(--yellow)" stroke-width="2"
-                stroke-dasharray="4 4" />
-              <text font-family="var(--font-display)" font-size="10" fill="var(--yellow)" letter-spacing="1.5">
-                <textPath href="#stampPath" startOffset="0%">
-                  ★ SO TASTY ★ SO CRISPY ★ SO FRESH ★ SO GOOD
+              <circle cx="60" cy="60" r="52" fill="var(--orange)" stroke="var(--white)" stroke-width="3" />
+              <circle cx="60" cy="60" r="45" fill="none" stroke="var(--white)" stroke-width="2"
+                stroke-dasharray="3 4" />
+              <path id="heroQualityPath" d="M 60,60 m -36,0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none" />
+              <text class="hero-stamp-ring-text" font-family="var(--font-display)" font-size="9.5" fill="var(--white)"
+                letter-spacing="1.2">
+                <textPath href="#heroQualityPath" startOffset="0%">
+                  &#9733; 100% PREMIUM QUALITY &#9733; SO GOOD
                 </textPath>
               </text>
+              <svg x="40" y="40" width="40" height="40">
+                <image href="assets/logo.png" width="40" height="40" preserveAspectRatio="xMidYMid meet"></image>
+              </svg>
             </svg>
           </div>
 
           <!-- Main Image Showcase -->
           <div class="hero-main-img-wrapper">
-            <img src="assets\WhatsApp Image 2026-05-20 at 10.06.08 PM.jpeg" alt="So Good Packagings Showcase" class="hero-main-img">
+            <img src="assets\WhatsApp Image 2026-05-20 at 10.06.08 PM.jpeg" alt="So Good Packagings Showcase"
+              class="hero-main-img">
           </div>
 
           <!-- Floating Doodles -->
@@ -167,13 +174,6 @@
             <circle cx="12" cy="11" r="1.2" fill="var(--yellow)" />
             <circle cx="16" cy="10" r="1.2" fill="var(--yellow)" />
             <circle cx="20" cy="11" r="1.2" fill="var(--yellow)" />
-          </svg>
-
-          <!-- Shrimp Doodle -->
-          <svg class="hero-doodle doodle-shrimp" viewBox="0 0 32 32"
-            style="fill: none; stroke: var(--white); stroke-width: 2.5; stroke-linecap: round;">
-            <path d="M26 12c-4-4-10-3-14 1s-5 8-5 12c0 2 2 3 3 1.5s2.5-4 5.5-5.5s7-1 9.5-3.5 2-4.5 1-5.5z" />
-            <path d="M12 14c-1.5-1.5-3.5-1-4.5.5s.5 3 2 3M24 10c0-3-1-5-3-6m1 7c1.5-1.5 3-1.5 4-3.5" />
           </svg>
 
           <!-- Sausage Doodle -->
@@ -228,8 +228,8 @@
         <!-- Left: Text content -->
         <div class="about-content">
           <h2 class="about-heading">
-            <span class="title-row">TASTE the</span>
-            <span class="title-row">GOODNESS <span class="script-accent">of</span> SO GOOD</span>
+            <span class="title-row"></span>
+            <span class="title-row">It's Really Good<span class="script-accent"></span></span>
           </h2>
           <div class="about-text">
             <p>
@@ -353,7 +353,7 @@
         <div class="gallery-title-wrapper">
           <!-- Chef Hat Logo -->
           <img class="title-logo" src="assets/logo.png" alt="So Good logo">
-          <h2 class="gallery-title">Our Products</h2>
+          <h2 class="gallery-title">Shop</h2>
           <!-- Handdrawn arrow pointing from the header to grid -->
           <svg class="title-arrow" viewBox="0 0 100 100"
             style="fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;">
@@ -453,7 +453,7 @@
 
       <!-- Centered View Gallery CTA -->
       <div class="gallery-footer">
-        <a href="#signature" class="btn btn-orange">Shop All Products</a>
+        <a href="#signature" class="btn btn-orange">Shop All</a>
       </div>
 
     </div>
@@ -494,20 +494,24 @@
           <div class="stamp-card-img-wrapper">
             <img src="assets/web 12.png" alt="Double Cheeseburger box">
           </div>
-          <h3 class="stamp-card-title">Burgers</h3>
+          <h3 class="stamp-card-title">Meat</h3>
+          <h4 class="stamp-card-subtitle">Cheeseburger</h4>
+          <br>
           <p class="stamp-card-desc">
             Juicy double beef patty, melted cheddar cheese, and soft buns. Ready to satisfy your biggest burger cravings
             in minutes.
           </p>
-          <span class="stamp-card-hashtags">#JUICY #BURGERLOVE</span>
+          <span class="stamp-card-hashtags">#JUICY #MEATLOVE</span>
         </div>
 
         <!-- Stamp Card 2: Chicken -->
         <div class="stamp-card" data-id="chicken-broast">
           <div class="stamp-card-img-wrapper">
-            <img src="assets/web 8.png" alt="Chicken Broast box">
+            <img src="assets/web 13.png" alt="Chicken Broast box">
           </div>
-          <h3 class="stamp-card-title">Broast</h3>
+          <h3 class="stamp-card-title">Chicken</h3>
+          <h4 class="stamp-card-subtitle">Chicken Strips</h4>
+          <br>
           <p class="stamp-card-desc">
             Golden, crunchy, and tender chicken broast seasoned with our chef's secret blend of herbs and spices.
           </p>
@@ -520,6 +524,8 @@
             <img src="assets/web 6.png" alt="Crispy Shrimp bag">
           </div>
           <h3 class="stamp-card-title">Seafood</h3>
+          <h4 class="stamp-card-subtitle">Crispy Shrimp</h4>
+          <br>
           <p class="stamp-card-desc">
             Premium catch-of-the-day crispy shrimp and tender fish fillets breaded to golden perfection for a crunchy
             seafood feast.
@@ -530,14 +536,17 @@
         <!-- Stamp Card 4: Oriental -->
         <div class="stamp-card" data-id="oriental-sausage">
           <div class="stamp-card-img-wrapper">
-            <img src="assets/web 10.png" alt="Oriental Sausage bag">
+            <img src="assets\Mozzarella-1Kg_-1-768x512.png" alt="Oriental Sausage bag">
           </div>
-          <h3 class="stamp-card-title">Sausages</h3>
+          <h3 class="stamp-card-title">Cheese</h3>
+          <h4 class="stamp-card-subtitle">Mozzarella cheese</h4>
+          <br>
           <p class="stamp-card-desc">
-            Rich oriental beef sausages and spiced chicken shawarma loaded with traditional aromatics for that authentic
-            street flavor.
+            Creamy mozzarella cheese with a smooth, melt-ready texture and mild, milky flavor. Perfect for topping
+            pizzas,
+            wraps, or cheesy snacks that everyone loves.
           </p>
-          <span class="stamp-card-hashtags">#SPICY #AROMATIC</span>
+          <span class="stamp-card-hashtags">#MELTY #CHEESY</span>
         </div>
 
       </div>
@@ -668,7 +677,7 @@
         <div class="footer-brand">
           <a href="#" class="footer-logo">
             <img src="assets/logo.png" alt="So Good logo">
-           
+
           </a>
           <p class="footer-brand-desc">
             Bringing families together with delicious, high-quality, and easy-to-cook meals. From burgers to crispy

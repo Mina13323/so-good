@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant's Requests - So Good</title>
+  <meta name="description" content="Send restaurant supply requests to So Good for signature food products.">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+
+<body class="restaurant-requests-page">
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="So Good logo">
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#about" class="nav-link">About Us</a>
+        <a href="index.html#recipes" class="nav-link">Recipes</a>
+        <a href="index.html#gallery" class="nav-link">Our Products</a>
+        <a href="index.html#signature" class="nav-link">Signature</a>
+        <a href="restaurant-requests.html" class="nav-link active">Restaurant's Requests</a>
+        <a href="index.html#location" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="index.html#signature" class="btn btn-orange">Order Now</a>
+        <div class="menu-toggle" id="mobile-menu-toggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="restaurant-requests section-padding" id="restaurant-requests">
+      <div class="container">
+        <div class="requests-grid">
+          <aside class="requests-sidebar" aria-label="Our signature restaurant categories">
+            <div class="requests-sidebar-head">
+              <span>Our</span>
+              <strong>Signature</strong>
+            </div>
+
+            <article class="request-signature-item">
+              <img src="assets/web 10.png" alt="Shawarma skewers">
+              <div>
+                <h3>Shawarma Skewers</h3>
+                <p>Prepared for restaurants and shops with consistent flavor, clean portions, and professional quality.</p>
+              </div>
+            </article>
+
+            <article class="request-signature-item">
+              <img src="assets/web 13.png" alt="Chicken products">
+              <div>
+                <h3>Chicken</h3>
+                <p>Fresh, carefully seasoned chicken products made for kitchens that need reliable taste and texture.</p>
+              </div>
+            </article>
+
+            <article class="request-signature-item">
+              <img src="assets/web 12.png" alt="Meat products">
+              <div>
+                <h3>Meat</h3>
+                <p>Wide meat selections with a rich profile, high quality, and dependable preparation performance.</p>
+              </div>
+            </article>
+
+            <article class="request-signature-item">
+              <img src="assets/web 6.png" alt="Fish and crispy seafood">
+              <div>
+                <h3>Fish</h3>
+                <p>Crispy shrimp, fish fillet, and seafood options ready for fast, golden cooking.</p>
+              </div>
+            </article>
+
+            <article class="request-signature-item">
+              <img src="assets/web 11.png" alt="Cheese products">
+              <div>
+                <h3>Cheese</h3>
+                <p>Dairy products selected for smooth melt, clean flavor, and everyday restaurant use.</p>
+              </div>
+            </article>
+          </aside>
+
+          <div class="requests-form-panel">
+            <div class="requests-form-header">
+              <h1>Restaurant's Requests</h1>
+            </div>
+
+            <form class="requests-form" action="#">
+              <label for="request-name">Name *</label>
+              <input id="request-name" name="name" type="text" required>
+
+              <label for="request-restaurant">Restaurant Name *</label>
+              <input id="request-restaurant" name="restaurant" type="text" required>
+
+              <label for="request-governorate">Governorate *</label>
+              <input id="request-governorate" name="governorate" type="text" required>
+
+              <label for="request-region">Region *</label>
+              <input id="request-region" name="region" type="text" required>
+
+              <label for="request-phone">Phone *</label>
+              <input id="request-phone" name="phone" type="tel" required>
+
+              <label for="request-email">Email Address *</label>
+              <input id="request-email" name="email" type="email" required>
+
+              <label for="request-message">Your Request *</label>
+              <textarea id="request-message" name="message" rows="5" required></textarea>
+
+              <button class="btn btn-orange requests-submit" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer requests-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 So Good Foods Inc. All Rights Reserved. Kite Design Studio.</p>
+        <p>Designed with Flavor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mainNav = document.getElementById('main-nav');
+
+    if (menuToggle && mainNav) {
+      const spans = menuToggle.querySelectorAll('span');
+      menuToggle.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+        const isActive = mainNav.classList.contains('active');
+        spans[0].style.transform = isActive ? 'rotate(45deg) translate(5px, 5px)' : 'none';
+        spans[1].style.opacity = isActive ? '0' : '1';
+        spans[2].style.transform = isActive ? 'rotate(-45deg) translate(5px, -6px)' : 'none';
+      });
+    }
+  </script>
+</body>
+
+</html>
